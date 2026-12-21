@@ -97,8 +97,4 @@ These five cities contribute about 49% of total sales.
 | City | Study what works in Wollongong and test it elsewhere | Sales by city |
 | Data quality | Make payment method mandatory at order entry | Blank records |
 
-## 6. Limitations
 
-- This is a practice project; the recommendations have not been implemented or tested.
-- Total Sales is before discount. Profit does not deduct shipping costs or refunds.
-- The findings describe patterns and do not prove their causes.
